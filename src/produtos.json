@@ -1,0 +1,5 @@
+[
+  { "id": 1, "nome": "Camiseta", "preco": 59.9 },
+  { "id": 2, "nome": "Caneca", "preco": 34.5 },
+  { "id": 3, "nome": "Adesivo", "preco": 9.9 }
+]
